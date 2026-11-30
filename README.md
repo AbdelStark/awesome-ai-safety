@@ -174,6 +174,7 @@ A computation proof covers its encoded circuit or program under the proof system
 - [Signet](https://github.com/Prismer-AI/signet) - Signed agent-action receipts and policy evidence; execution remains an assertion unless independently observed.
 - [Phionyx](https://github.com/halvrenofviryel/phionyx-research) - **Research.** Experimental governance gates and signed replay evidence; no independent validation of safety effectiveness is established here.
 - [Remote Attestation Procedures Architecture](https://www.rfc-editor.org/rfc/rfc9334.html) - **Standard.** Roles, evidence and appraisal for remote attestation; measured platform state is evaluated under an explicit policy.
+- [minerva-verify](https://github.com/dwaynewyj/minerva-verify) - Offline verifier (Node.js, Apache-2.0) for evidence packets exported from MINERVA, a commercial product: recomputes the hash-chained ledger, checks RFC 3161 receipts and Ed25519-signed checkpoints, and replays agents' decision chains; a pass shows the export is intact, not that it captured every action.
 
 ## Governance and assurance
 
@@ -187,6 +188,7 @@ A computation proof covers its encoded circuit or program under the proof system
 - [OWASP LLM Top 10](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) - Application-security risks, attack scenarios and mitigations in the 2026 edition.
 - [OWASP Agentic Top 10](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) - Threats and mitigations for agentic applications in the 2026 edition.
 - [AISI Cyber Safety-Case Template](https://www.aisi.gov.uk/research/safety-case-template-for-frontier-ai-a-cyber-inability-argument-2) - Research template connecting risk models, proxy tasks and evaluation evidence in a structured assurance argument.
+- [OSFI Technology Risk Bulletin: Generative and Agentic AI](https://www.osfi-bsif.gc.ca/en/risks/technology-cyber-risk-management/technology-risk-bulletin/generative-agentic-artificial-intelligence-implications-technology-cyber-security-operational) - Sound practices from Canada's financial regulator (July 2026) for generative and agentic AI at banks and insurers, covering accountability, agent autonomy and access, human oversight, cyber security and third-party AI; sound practices, not a guideline.
 
 ### Fairness assessment
 
