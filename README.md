@@ -149,6 +149,7 @@ These are bounded research artifacts. Code, data, model weights and underlying a
 - [CyberSecEval](https://github.com/meta-llama/PurpleLlama/tree/main/CybersecurityBenchmarks) - Cybersecurity evaluation code from PurpleLlama; task suites measure different attack and assistance behaviors.
 - [MACHIAVELLI](https://github.com/aypan17/machiavelli) - Text-game benchmark of agent competence and harmful or unethical choices in simulated scenarios.
 - [DecodingTrust](https://github.com/AI-secure/DecodingTrust) - Evaluation suite covering multiple trustworthiness dimensions on specified tasks and models.
+- [Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi) - **Research.** Tests whether LLM agents can remove planted faults such as backdoors and shortcuts from small models without gradients or side effects on other inputs; models are released for research use, and one test source is CC BY-NC.
 - [Anthropic Model-Written Evaluations](https://github.com/anthropics/evals) - **Historical data.** Model-generated evaluations of persona, sycophancy, risk-related behavior and bias, released under CC BY 4.0.
 
 ## Formal verification and execution evidence
