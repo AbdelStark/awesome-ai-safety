@@ -251,6 +251,7 @@ Links lead to primary research feeds or organizational pages. Their inclusion is
 | [Redwood Research](https://www.redwoodresearch.org/) | AI control and evaluation of deceptive behavior. |
 | [ARC](https://www.alignment.org/) | Theoretical research on explaining model behavior. |
 | [METR](https://metr.org/) | Evaluations of autonomous model and agent capabilities. |
+| [Hermes Labs](https://hermes-labs.ai/research) | Research on missing cases in agent evaluations and the limits of prompt-injection sensing. |
 | [Center for AI Safety](https://safe.ai/) | Risk research, evaluations and educational resources. |
 | [FAR AI](https://www.far.ai/) | Technical AI-safety research and research support. |
 | [Apollo Research](https://www.apolloresearch.ai/) | Evaluating deceptive behavior and related model risks. |
