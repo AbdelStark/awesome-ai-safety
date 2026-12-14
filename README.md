@@ -116,6 +116,7 @@ Features and graphs are hypotheses about computation. Validate interpretations w
 - [Llama Guard](https://github.com/meta-llama/PurpleLlama/tree/main/Llama-Guard) - **Restricted models.** Input/output content-safety classifiers; model terms differ from PurpleLlama's evaluation-code license.
 - [Inspect Sandboxing](https://inspect.aisi.org.uk/sandboxing.html) - Evaluation execution guide; only work explicitly routed through the sandbox interface runs inside that boundary.
 - [OWASP AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) - Guidance on tool permissions, memory separation, approvals and monitoring for agent applications.
+- [au-health-ndis-ai-privacy](https://github.com/jeremy665/au-health-ndis-ai-privacy) - Zero-dependency MIT CLI and ES module for Australian healthcare and NDIS AI guardrails (Privacy Act 1988 APP 3, APP 8, APP 1.7-1.9, TGA SaMD red-line exit gates) and pre-inference Medicare/IHI/NDIS PII redaction; operational engineering helper only, not legal or clinical advice.
 
 ### Model supply chain
 
