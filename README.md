@@ -115,6 +115,7 @@ Features and graphs are hypotheses about computation. Validate interpretations w
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Schema and custom-validator checks for language-model inputs and outputs; guarantees depend on what each validator actually checks.
 - [Llama Guard](https://github.com/meta-llama/PurpleLlama/tree/main/Llama-Guard) - **Restricted models.** Input/output content-safety classifiers; model terms differ from PurpleLlama's evaluation-code license.
 - [Inspect Sandboxing](https://inspect.aisi.org.uk/sandboxing.html) - Evaluation execution guide; only work explicitly routed through the sandbox interface runs inside that boundary.
+- [AIGov Core](https://github.com/AIGovDev/aigov-core) - Open-source runtime for checking configured authorization rules and recording evidence for agent actions, with a reproducible local reference workflow.
 - [OWASP AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) - Guidance on tool permissions, memory separation, approvals and monitoring for agent applications.
 
 ### Model supply chain
