@@ -172,6 +172,7 @@ A computation proof covers its encoded circuit or program under the proof system
 - [zkml](https://github.com/ddkang/zkml) - **Research.** Halo2 proof-of-concept for supported ONNX inference computations.
 - [Orion](https://github.com/gizatechxyz/orion) - **Historical.** Archived Cairo implementation of ONNX inference operators for verifiable computation.
 - [Signet](https://github.com/Prismer-AI/signet) - Signed agent-action receipts and policy evidence; execution remains an assertion unless independently observed.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - Offline checks of supported AI execution evidence archives for incident review, with per-check results scoped to record integrity.
 - [Phionyx](https://github.com/halvrenofviryel/phionyx-research) - **Research.** Experimental governance gates and signed replay evidence; no independent validation of safety effectiveness is established here.
 - [Remote Attestation Procedures Architecture](https://www.rfc-editor.org/rfc/rfc9334.html) - **Standard.** Roles, evidence and appraisal for remote attestation; measured platform state is evaluated under an explicit policy.
 
