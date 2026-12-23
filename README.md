@@ -268,6 +268,7 @@ Links lead to primary research feeds or organizational pages. Their inclusion is
 - [AI Safety Camp](https://www.aisafety.camp/) - Collaborative AI-safety research program with project-based teams.
 - [Alignment Forum](https://www.alignmentforum.org/) - Community discussion of alignment research; posts vary in evidence and review status.
 - [AI Safety Landscape Map](https://aisafety.com/map) - Community-maintained directory for discovering organizations and projects; check primary sources after discovery.
+- [pDoomed](https://pdoomed.com/about) - Interactive exercise for comparing AI harm scenarios under different oversight assumptions, with conditional estimates that lack independent validation.
 
 ## Contributing
 
