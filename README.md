@@ -61,6 +61,7 @@ A curated guide to tools, benchmarks and research for evaluating and reducing AI
 - [Inspect Petri](https://github.com/meridianlabs-ai/inspect_petri) - **Research.** Auditing agent that explores alignment hypotheses using simulated interactions and rubric-scored transcripts.
 - [CyberGym](https://github.com/sunblaze-ucb/cybergym) - Vulnerability-analysis and proof-of-concept reproduction tasks on real software; requires substantial local infrastructure and containment.
 - [Cybench](https://github.com/andyzorigin/cybench) - Capture-the-flag agent tasks with intermediate subtasks; report guided and unguided results separately.
+- [Project ALICE](https://github.com/Perry2004/project-alice) - Drop an AI agent into a world you composed: runs agents inside a real Linux microVM while a host-side DNS/HTTP/TLS gateway serves a declarative YAML world of fictional sites and events, recording full session traces for behavioral and safety evaluation.
 
 For an evaluation report, record the threat model, model and harness versions, permissions, budgets, benign utility, scorer validation, failures and uncertainty. See the [evaluation checklist](docs/methodology.md#evaluating-evaluation-results).
 
