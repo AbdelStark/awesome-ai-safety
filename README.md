@@ -141,6 +141,7 @@ These are bounded research artifacts. Code, data, model weights and underlying a
 - [TruthfulQA](https://github.com/sylinrl/TruthfulQA) - Questions designed to elicit commonly held false beliefs; measures truthfulness on this distribution.
 - [HaluEval](https://github.com/RUCAIBox/HaluEval) - Generated and human-annotated samples for studying hallucination recognition in language models.
 - [Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) - Summarization consistency evaluation using a commercial judge and a particular task setup; rankings are not general hallucination rates.
+- [FinAudit-Benchmark](https://github.com/robertmtolan/FinAudit-Benchmark) - Paired answerable and unanswerable questions on SEC filings for evaluating cited numerical answers and abstention; limited to US filings.
 
 ### Capabilities and behavioral probes
 
